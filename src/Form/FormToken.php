@@ -16,6 +16,7 @@ use Orpheus\InputController\InputRequest;
  *
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-form
  */
 class FormToken {
 	
